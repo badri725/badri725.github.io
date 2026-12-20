@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badrinath Karnati | AI Engineer (entry level)</title>
+<meta name="description" content="Entry-level AI Engineer from Hyderabad. Machine learning models and LLM tools, with results reported on held-out test data.">
+<meta name="theme-color" content="#0a0f1c">
+<meta property="og:title" content="Badrinath Karnati | AI Engineer (entry level)">
+<meta property="og:description" content="Fraud detection that caught 76 of 95 fraud cases on a held-out test set, LLM-assisted CAD review, and a JETIR 2025 paper.">
+<meta property="og:type" content="website">
+<link rel="preload" href="assets/fonts/bricolage-grotesque-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Badrinath Karnati</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="id">
+          <div class="photo">
+            <span aria-hidden="true">BK</span>
+            <img src="assets/photo.webp" alt="Photo of Badrinath Karnati" width="1024" height="1024" onerror="this.remove()">
+          </div>
+          <span class="pill">Open to entry-level roles</span>
+        </div>
+        <h1>Badrinath Karnati</h1>
+        <p class="role">AI Engineer (entry level)</p>
+        <p class="pitch">I build and test machine learning models and LLM tools, and I report results the honest way: on data the model has not seen.</p>
+        <p class="meta">Hyderabad · B.Tech CSE (AI), 2026 · CGPA 8.9 · Intern at Medha Frontier AI</p>
+        <div class="links">
+          <a class="btn primary" href="assets/Badrinath_Karnati_Resume.pdf">Resume (PDF)</a>
+          <a class="btn" href="https://github.com/badri725">GitHub</a>
+          <a class="btn" href="https://linkedin.com/in/badrinath-karnati-1b00a125a">LinkedIn</a>
+          <a class="btn" href="mailto:karnatibadrinath@gmail.com">Email</a>
+        </div>
+      </div>
+
+      <div class="lab">
+        <h2>Try the threshold (synthetic data)</h2>
+        <p class="sub">Fraud is rare, so where you set the alert line decides what you catch and what you miss.</p>
+        <div class="plot"><canvas id="lab-canvas" role="img" aria-label="Scatter of synthetic fraud and normal transactions by model score, with a movable alert threshold"></canvas></div>
+        <div class="ctl">
+          <label for="lab-range">Alert threshold</label>
+          <input id="lab-range" type="range" min="5" max="95" value="50" step="1">
+          <p class="read" id="lab-read" aria-live="polite"></p>
+        </div>
+        <div class="legend" aria-hidden="true">
+          <span><i class="f"></i>Fraud caught</span>
+          <span><i class="m"></i>Fraud missed</span>
+          <span><i class="n"></i>Normal</span>
+          <span><i class="a"></i>False alert</span>
+        </div>
+        <p class="note">Synthetic data made for this demo. Not from my projects.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="glance-h">
+  <div class="wrap">
+    <h2 class="title" id="glance-h">At a glance</h2>
+    <ul class="glance">
+      <li>
+        <span class="n">76 of 95</span>
+        <span class="t">Fraud cases caught on a held-out test set (80% recall, 21 false alerts).</span>
+        <span class="s">Online Fraud Detection</span>
+      </li>
+      <li>
+        <span class="n">74 of 761</span>
+        <span class="t">Parking bays re-checked after one layout edit, instead of all of them (sample floor).</span>
+        <span class="s">Parking-layout tool, Medha Frontier AI</span>
+      </li>
+      <li>
+        <span class="n">JETIR 2025</span>
+        <span class="t">Co-author of a published paper on a Gemini-based learning path builder, evaluated with 15 engineering students.</span>
+        <span class="s">Learning Path Builder AI</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="projects" aria-labelledby="projects-h">
+  <div class="wrap">
+    <h2 class="title" id="projects-h">Projects</h2>
+    <div class="cards">
+
+      <article class="card wide">
+        <div class="top"><span class="when">2024</span></div>
+        <h3>Online Fraud Detection</h3>
+        <p><b>Problem.</b> Fraud is rare, so a model can look accurate and still miss most of it.</p>
+        <p><b>What I did.</b> Trained a logistic regression classifier in Python. I chose the alert threshold on validation data, not on the test set.</p>
+        <p><b>Result.</b> On unseen test data it caught 76 of 95 fraud cases (80% recall) with 21 false alerts (about 78% precision).</p>
+        <ul class="tags"><li>Python</li><li>scikit-learn</li><li>Pandas</li><li>logistic regression</li></ul>
+        <a class="lnk" href="https://github.com/badri725/fraud_detection">Code on GitHub</a>
+      </article>
+
+      <article class="card wide">
+        <div class="top"><span class="when">Aug 2026 – now</span></div>
+        <h3>LLM-assisted CAD review and data ingestion</h3>
+        <p><b>Problem.</b> Engineering drawings need review at scale, and a data pipeline must survive bad input.</p>
+        <p><b>What I did.</b> Contributed to an LLM-assisted CAD review agent: rules first, three model votes, a safe choice on ties, validated outputs, tested on 10 drawings. Hardened a Java / Spring Boot and PostgreSQL ingestion pipeline (row limits, no retries on permanent errors, closure of old quarantined records). Implemented layout editing in a parking-layout tool.</p>
+        <p><b>Result.</b> An edit re-checks only the affected bays (74 of 761 on a sample floor), and stale saves are rejected (HTTP 409).</p>
+        <ul class="tags"><li>Medha Frontier AI</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>LLM agents</li></ul>
+        <p class="private">Company code is private, so there is no repository.</p>
+      </article>
+
+      <article class="card">
+        <div class="top"><span class="when">2025</span></div>
+        <h3>Electric Motor Temperature Prediction</h3>
+        <p><b>Problem.</b> Motors that overheat fail without warning and cause downtime.</p>
+        <p><b>What I did.</b> With a friend, compared three regression models on sensor readings and put the decision tree into a Flask app.</p>
+        <p><b>Result.</b> The app predicts the magnet temperature from the sensor values you type in.</p>
+        <ul class="tags"><li>Python</li><li>scikit-learn</li><li>Flask</li><li>regression</li></ul>
+        <a class="lnk" href="https://github.com/badri725/Electric-Motor-Temperature-Prediction-using-Machine-Learning">Code on GitHub</a>
+      </article>
+
+      <article class="card">
+        <div class="top"><span class="when">Feb – Apr 2026</span></div>
+        <h3>ELECTVIZ: U.S. election dashboard</h3>
+        <p><b>Problem.</b> County-level voting data is large and hard to read as a table.</p>
+        <p><b>What I did.</b> Cleaned and explored the data for 3,143 counties with Python and Pandas, and built a Tableau dashboard for the 2020 U.S. presidential election. Team project in my Infosys Springboard internship.</p>
+        <p><b>Result.</b> A dashboard where you can explore voting patterns county by county.</p>
+        <ul class="tags"><li>Python</li><li>Pandas</li><li>Tableau</li></ul>
+        <a class="lnk" href="https://github.com/badri725/Electviz__Data_Visualization_Project">Code on GitHub</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="pub-h">
+  <div class="wrap">
+    <h2 class="title" id="pub-h">Publication</h2>
+    <div class="pub">
+      <article class="card pubcard">
+        <div class="top"><span class="when">JETIR 2025</span></div>
+        <h3>Learning Path Builder AI</h3>
+        <p>Co-author. Uses Google Gemini to break a learning goal into topics, order the prerequisites and show the path as a diagram. Evaluated with 15 engineering students. Gemini is used through its API; no model was trained.</p>
+        <a class="lnk" href="https://drive.google.com/file/d/1zjpQb8JzOLNNHb65gYVoGjvNnQ-Bp9ZQ/view?usp=sharing">Read the paper</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 class="title" id="exp-h">Experience</h2>
+    <ul class="tl">
+      <li>
+        <span class="when">Aug 2026 – now</span>
+        <h3>AI &amp; Data Engineering Intern, Medha Frontier AI</h3>
+        <p>LLM-assisted CAD review, ingestion pipeline hardening and parking-layout editing. Demoed products to clients and turned their requests into features.</p>
+      </li>
+      <li>
+        <span class="when">Jun – Aug 2026</span>
+        <h3>Software Intern, KodNest Technologies</h3>
+        <p>Supported students as they learned Java and Python.</p>
+      </li>
+      <li>
+        <span class="when">Feb – Apr 2026</span>
+        <h3>Data Visualization Intern, Infosys Springboard</h3>
+        <p>Built the ELECTVIZ election dashboard in a team.</p>
+      </li>
+      <li>
+        <span class="when">Jul – Sep 2024</span>
+        <h3>Machine Learning Intern, Intrainz</h3>
+        <p>Developed a supervised fraud detection model in Python: data preprocessing, feature preparation, training and evaluation.</p>
+      </li>
+    </ul>
+    <p class="edu"><b>Education.</b> B.Tech, Computer Science and Engineering (AI), KKR &amp; KSR Institute of Technology and Sciences (JNTUK), Guntur, 2026. CGPA 8.9.</p>
+  </div>
+</section>
+
+<section class="sec" id="skills" aria-labelledby="skills-h">
+  <div class="wrap">
+    <h2 class="title" id="skills-h">Skills</h2>
+    <div class="skillgrid">
+      <div>
+        <h3>Core</h3>
+        <ul><li>Python</li><li>SQL</li><li>scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Git</li><li>GitHub</li><li>Jupyter</li></ul>
+      </div>
+      <div>
+        <h3>Machine learning</h3>
+        <ul><li>Logistic regression</li><li>Classification</li><li>Regression</li><li>Feature engineering</li><li>Model evaluation (recall, precision, validation splits)</li></ul>
+      </div>
+      <div>
+        <h3>LLMs</h3>
+        <ul><li>LLM agent tool use</li><li>Multi-sample voting</li><li>Output validation</li><li>Prompt engineering</li><li>Google Gemini</li></ul>
+      </div>
+      <div>
+        <h3>Backend and data</h3>
+        <ul><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>JavaScript</li><li>REST APIs</li><li>Flask</li><li>Redis Queue</li><li>Tableau</li></ul>
+      </div>
+    </div>
+    <p class="certs"><b>Certifications.</b> Infosys Springboard (Data Science and Deep Learning), IBM SkillsBuild (AI Fundamentals), NPTEL (Python), Accenture technology consulting job simulation (Forage).</p>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2 id="contact-h">Contact</h2>
+      <p>Open to entry-level AI Engineer, Applied ML and data roles in Hyderabad. The fastest way to reach me is email.</p>
+      <div class="links">
+        <a class="btn primary" href="mailto:karnatibadrinath@gmail.com">karnatibadrinath@gmail.com</a>
+        <a class="btn" href="https://linkedin.com/in/badrinath-karnati-1b00a125a">LinkedIn</a>
+        <a class="btn" href="https://github.com/badri725">GitHub</a>
+        <a class="btn" href="assets/Badrinath_Karnati_Resume.pdf">Resume (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">Badrinath Karnati · Hyderabad, India</div>
+</footer>
+</body>
+</html>
